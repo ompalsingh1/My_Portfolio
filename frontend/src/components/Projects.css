@@ -1,0 +1,266 @@
+
+.projects-section {
+  background: #F5F5F5;
+  color: #121417;
+  padding: 30px 8%;
+}
+
+.projects-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Heading */
+
+.projects-heading {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.projects-label {
+  color: #3B82F6;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.projects-heading h2 {
+  font-size: 42px;
+  font-weight: 800;
+  margin: 12px 0;
+}
+
+.projects-heading h2 span {
+  color: #3B82F6;
+}
+
+.projects-heading p {
+  color: #6B7280;
+  font-size: 15px;
+  margin-top: 12px;
+}
+
+.projects-heading-line {
+  width: 65px;
+  height: 4px;
+  background: #3B82F6;
+  border-radius: 10px;
+  margin: 20px auto 0;
+}
+
+/* Project grid */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+
+/* Project card */
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 15px;
+  padding: 30px;
+  transition: 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-7px);
+  border-color: #3B82F6;
+  box-shadow: 0 15px 35px rgba(59, 130, 246, 0.10);
+}
+
+.project-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.project-icon {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #3B82F6;
+  background: rgba(59, 130, 246, 0.10);
+  border-radius: 13px;
+}
+
+.project-number {
+  color: #E5E7EB;
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.project-category {
+  color: #2563EB;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.project-card h3 {
+  color: #121417;
+  font-size: 25px;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.project-card h4 {
+  color: #6B7280;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.project-description {
+  color: #555D68;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+/* Features */
+
+.project-features h5,
+.project-technologies h5 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #222831;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 13px;
+}
+
+.project-features ul {
+  padding-left: 20px;
+  margin-bottom: 25px;
+}
+
+.project-features li {
+  color: #555D68;
+  font-size: 13px;
+  line-height: 1.9;
+  padding-left: 4px;
+}
+
+.project-features li::marker {
+  color: #3B82F6;
+}
+
+/* Technology tags */
+
+.project-technologies {
+  margin-top: auto;
+}
+
+.project-technologies h5 svg {
+  color: #3B82F6;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.project-tags span {
+  padding: 7px 11px;
+  color: #2563EB;
+  background: #EFF6FF;
+  border: 1px solid #DBEAFE;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* Project links */
+
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+  padding-top: 22px;
+  border-top: 1px solid #E5E7EB;
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  color: #FFFFFF;
+  background: #121417;
+  border-radius: 7px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.project-link:hover {
+  color: #FFFFFF;
+  background: #3B82F6;
+}
+
+.project-live-link {
+  color: #2563EB;
+  background: #EFF6FF;
+}
+
+.project-live-link:hover {
+  color: #FFFFFF;
+  background: #2563EB;
+}
+
+/* More projects */
+
+.more-projects {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.more-projects p {
+  color: #6B7280;
+  font-size: 14px;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+    max-width: 650px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .projects-section {
+    padding: 75px 6%;
+  }
+
+  .projects-heading h2 {
+    font-size: 35px;
+  }
+}
+
+@media (max-width: 480px) {
+  .project-card {
+    padding: 23px;
+  }
+
+  .project-card h3 {
+    font-size: 22px;
+  }
+}
