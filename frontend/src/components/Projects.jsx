@@ -65,7 +65,7 @@ const projects = [
     ],
     icon: Landmark,
     github: "https://github.com/ompalsingh1/SHUBH-MicroFinance-Enterprises",
-    live: "",
+    live: "https://shubh-micro-finance-enterprises.vercel.app",
   },
   {
     number: "03",
