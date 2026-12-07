@@ -1,5 +1,6 @@
 
 import {
+  Bot,
   GraduationCap,
   Landmark,
   ExternalLink,
@@ -64,6 +65,26 @@ const projects = [
     ],
     icon: Landmark,
     github: "https://github.com/ompalsingh1/SHUBH-MicroFinance-Enterprises",
+    live: "",
+  },
+  {
+    number: "03",
+    title: "Friday Assistant",
+    subtitle: "Voice-Controlled AI Assistant",
+    category: "Python Desktop Assistant",
+    skillCategories: ["Software Development", "Artificial Intelligence"],
+    description:
+      "A Python voice assistant that recognizes speech and helps users play music on YouTube, open websites, and control system functions, with system tray integration.",
+    features: [
+      "Voice recognition",
+      "Play music on YouTube",
+      "Open websites",
+      "System control",
+      "System tray integration",
+    ],
+    technologies: ["Python", "SpeechRecognition", "pyttsx3", "pywhatkit"],
+    icon: Bot,
+    github: "https://github.com/ompalsingh1/Friday-Assistant",
     live: "",
   },
 ];
