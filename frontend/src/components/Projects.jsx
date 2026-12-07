@@ -40,7 +40,7 @@ const projects = [
   },
   {
     number: "02",
-    title: "Loan Management System",
+    title: "Shubh Microfinance & Enterprises",
     subtitle: "Loan & Repayment Management",
     category: "Full-Stack Web Application",
     skillCategories: ["Software Development"],
@@ -63,7 +63,7 @@ const projects = [
       "Tailwind CSS",
     ],
     icon: Landmark,
-    github: "https://github.com/ompalsingh1/LoanManagementSystem",
+    github: "https://github.com/ompalsingh1/SHUBH-MicroFinance-Enterprises",
     live: "",
   },
 ];
