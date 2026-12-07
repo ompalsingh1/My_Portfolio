@@ -56,6 +56,39 @@
   gap: 28px;
 }
 
+.project-filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: -30px 0 32px;
+}
+
+.project-filter {
+  padding: 9px 16px;
+  color: #4B5563;
+  background: #FFFFFF;
+  border: 1px solid #D1D5DB;
+  border-radius: 999px;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.project-filter:hover,
+.project-filter.is-active {
+  color: #FFFFFF;
+  background: #3B82F6;
+  border-color: #3B82F6;
+}
+
+.project-filter:focus-visible {
+  outline: 3px solid rgba(59, 130, 246, 0.35);
+  outline-offset: 3px;
+}
+
 /* Project card */
 
 .project-card {

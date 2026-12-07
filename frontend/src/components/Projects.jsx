@@ -6,6 +6,7 @@ import {
   ArrowUpRight,
   Code2,
 } from "lucide-react";
+import { useState } from "react";
 
 import "./Projects.css";
 
@@ -15,6 +16,7 @@ const projects = [
     title: "Unimate AI",
     subtitle: "Intelligent University Assistant",
     category: "AI-Powered Web Application",
+    skillCategories: ["Software Development", "Artificial Intelligence"],
     description:
       "An intelligent university assistant designed to help students access academic resources, previous year question papers, study materials, and AI-powered academic support from one platform.",
     features: [
@@ -33,7 +35,7 @@ const projects = [
       "JWT",
     ],
     icon: GraduationCap,
-    github: "https://github.com/ompalsingh1",
+    github: "https://github.com/ompalsingh1/AKSUnimate-AI",
     live: "",
   },
   {
@@ -41,6 +43,7 @@ const projects = [
     title: "Loan Management System",
     subtitle: "Loan & Repayment Management",
     category: "Full-Stack Web Application",
+    skillCategories: ["Software Development"],
     description:
       "A responsive web application designed to manage loan records, employees, customers, installments, and payment tracking through separate owner and employee dashboards.",
     features: [
@@ -65,9 +68,16 @@ const projects = [
   },
 ];
 
+const projectFilters = ["All", "Software Development", "Artificial Intelligence"];
+
 function Projects() {
+  const [activeFilter, setActiveFilter] = useState("All");
+  const visibleProjects = projects.filter(
+    (project) => activeFilter === "All" || project.skillCategories.includes(activeFilter),
+  );
+
   return (
-    <section className="projects-section" id="projects">
+    <section className="projects-section">
       <div className="projects-container">
 
         <div className="projects-heading">
@@ -80,8 +90,22 @@ function Projects() {
           <div className="projects-heading-line"></div>
         </div>
 
+        <div className="project-filters" role="group" aria-label="Filter projects by skill category">
+          {projectFilters.map((filter) => (
+            <button
+              key={filter}
+              type="button"
+              className={`project-filter${activeFilter === filter ? " is-active" : ""}`}
+              aria-pressed={activeFilter === filter}
+              onClick={() => setActiveFilter(filter)}
+            >
+              {filter}
+            </button>
+          ))}
+        </div>
+
         <div className="projects-grid">
-          {projects.map((project) => {
+          {visibleProjects.map((project) => {
             const ProjectIcon = project.icon;
 
             return (
