@@ -61,6 +61,11 @@
   flex: 1;
 }
 
+.portfolio-nav-content > .portfolio-contact-btn,
+.portfolio-nav-content > .portfolio-resume-btn {
+  flex-shrink: 0;
+}
+
 /* NAV LINKS */
 
 .portfolio-nav-links {
@@ -157,6 +162,45 @@
   transform: translate(3px, -3px);
 }
 
+/* RESUME DOWNLOAD BUTTON */
+
+.portfolio-resume-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  margin-left: 12px;
+  padding: 13px 18px;
+
+  color: #ffffff;
+  background: rgba(167, 139, 250, 0.1);
+  border: 1px solid rgba(87, 49, 202, 0.936);
+  border-radius: 10px;
+
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+
+  transition: all 0.3s ease;
+}
+
+.portfolio-resume-btn span {
+  font-size: 16px;
+  transition: transform 0.3s ease;
+}
+
+.portfolio-resume-btn:hover {
+  color: #ffffff;
+  background: rgba(167, 139, 250, 0.18);
+  border-color: #4b1ade;
+  transform: translateY(-2px);
+}
+
+.portfolio-resume-btn:hover span {
+  transform: translateY(3px);
+}
+
 /* MOBILE MENU BUTTON */
 
 .portfolio-menu-toggle {
@@ -180,6 +224,11 @@
   background: rgba(167, 139, 250, 0.2);
 }
 
+.portfolio-mobile-actions,
+.portfolio-mobile-resume-btn {
+  display: none;
+}
+
 /* ==============================
    RESPONSIVE DESIGN
 ================================ */
@@ -189,6 +238,30 @@
   .portfolio-nav {
     min-height: 72px;
     padding: 0 22px;
+  }
+
+  .portfolio-mobile-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .portfolio-mobile-resume-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+
+    min-height: 43px;
+    padding: 10px 12px;
+
+    color: #c4b5fd;
+    background: rgba(167, 139, 250, 0.1);
+    border: 1px solid rgba(167, 139, 250, 0.38);
+    border-radius: 9px;
+
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
   }
 
   .portfolio-menu-toggle {
@@ -238,6 +311,16 @@
   .portfolio-contact-btn {
     justify-content: center;
     width: 100%;
+  }
+
+  .portfolio-resume-btn {
+    justify-content: center;
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .desktop-resume-btn {
+    display: none;
   }
 }
 

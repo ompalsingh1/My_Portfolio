@@ -15,6 +15,14 @@ const navLinks = [
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
 
+  const handleResumeDownload = async (event) => {
+    event.preventDefault();
+    setMenuOpen(false);
+
+    const { generateResume } = await import("../utils/generateResume");
+    generateResume();
+  };
+
   return (
     <header className="portfolio-header">
       <nav className="portfolio-nav">
@@ -22,15 +30,26 @@ export default function Header() {
           Ompal Singh
         </a>
 
-        <button
-          type="button"
-          className="portfolio-menu-toggle"
-          onClick={() => setMenuOpen(!menuOpen)}
-          aria-label="Toggle menu"
-          aria-expanded={menuOpen}
-        >
-          {menuOpen ? "✕" : "☰"}
-        </button>
+        <div className="portfolio-mobile-actions">
+          <a
+            href="#download-cv"
+            className="portfolio-mobile-resume-btn"
+            onClick={handleResumeDownload}
+            aria-label="Download Ompal Singh resume"
+          >
+            CV <span aria-hidden="true">↓</span>
+          </a>
+
+          <button
+            type="button"
+            className="portfolio-menu-toggle"
+            onClick={() => setMenuOpen(!menuOpen)}
+            aria-label="Toggle menu"
+            aria-expanded={menuOpen}
+          >
+            {menuOpen ? "✕" : "☰"}
+          </button>
+        </div>
 
         <div className={`portfolio-nav-content ${menuOpen ? "open" : ""}`}>
           <ul className="portfolio-nav-links">
@@ -52,6 +71,15 @@ export default function Header() {
             onClick={() => setMenuOpen(false)}
           >
             Let's Connect <span>↗</span>
+          </a>
+
+          <a
+            href="#download-cv"
+            className="portfolio-resume-btn desktop-resume-btn"
+            onClick={handleResumeDownload}
+            aria-label="Download Ompal Singh resume"
+          >
+            CV <span aria-hidden="true">↓</span>
           </a>
         </div>
       </nav>
